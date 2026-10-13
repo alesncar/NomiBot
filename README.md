@@ -1,4 +1,6 @@
-# Monitor de Nomeações Periciais
+# NomiBot
+
+**Monitor de Nomeações Periciais**
 
 Automação desktop que acompanha, todos os dias, as publicações judiciais dirigidas a uma equipe de perícia. Ela identifica nomeações, prazos e intimações, organiza tudo em planilhas e envia um boletim diário por e-mail.
 
